@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "@nestjs/config": "^4.0.3",
+    "@nestjs/typeorm": "^11.0.0",
+    "mysql2": "^3.20.0",
+    "node-fetch": "^2.7.0",
+    "typeorm": "^0.3.28"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0"
+  }
+}
